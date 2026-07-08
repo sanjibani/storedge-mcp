@@ -1,6 +1,6 @@
-"""Storedge exceptions — typed hierarchy with structured context.
+"""Storedge exceptions - typed hierarchy with structured context.
 
-Pattern: stripe-python / boto3 — every error carries structured fields
+Pattern: stripe-python / boto3 - every error carries structured fields
 (http_status, error_code, request_id) so callers can branch on cause, not
 just message text. The base class is never raised directly.
 
@@ -15,7 +15,7 @@ class StoredgeError(Exception):
     """Base exception for all Storedge client errors.
 
     Subclasses set a default ``http_status`` and may add their own structured
-    fields. Never raise this directly — raise the most specific subclass.
+    fields. Never raise this directly - raise the most specific subclass.
     """
 
     http_status: int | None = None
@@ -51,13 +51,13 @@ class StoredgeAuthError(StoredgeError):
 
 
 class StoredgeNotFoundError(StoredgeError):
-    """404 — resource doesn't exist or you don't have access."""
+    """404 - resource doesn't exist or you don't have access."""
 
     http_status = 404
 
 
 class StoredgeRateLimitError(StoredgeError):
-    """429 — rate limit hit. Includes ``retry_after`` if the server sent one."""
+    """429 - rate limit hit. Includes ``retry_after`` if the server sent one."""
 
     http_status = 429
 

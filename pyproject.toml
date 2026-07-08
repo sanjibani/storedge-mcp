@@ -27,14 +27,15 @@ classifiers = [
 dependencies = [
     "mcp[cli]>=1.0.0",
     "httpx>=0.27.0",
+    "authlib>=1.3.0",
     "pydantic>=2.5.0",
     "structlog>=24.1.0",
 ]
 
 [project.urls]
-Homepage = "https://github.com/sanjibani/storedge_mcp"
-Issues = "https://github.com/sanjibani/storedge_mcp/issues"
-Changelog = "https://github.com/sanjibani/storedge_mcp/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/sanjibani/storedge-mcp"
+Issues = "https://github.com/sanjibani/storedge-mcp/issues"
+Changelog = "https://github.com/sanjibani/storedge-mcp/blob/main/CHANGELOG.md"
 "Other MCPs" = "https://github.com/sanjibani?q=-mcp"
 "Custom MCP engagements" = "https://sanjibani.github.io/mcp-services/"
 

@@ -1,4 +1,4 @@
-"""storedge_mcp MCP — public surface.
+"""storedge_mcp MCP - public surface.
 
 NOTE: ``__version__`` is defined BEFORE any subpackage import. ``client.py``
 imports ``from . import __version__`` (for the User-Agent header) so the
